@@ -1,0 +1,8 @@
+{
+    "name": "treatise-monorepo",
+    "type": "module",
+    "private": true,
+    "workspaces": [
+        "api"
+    ]
+}
